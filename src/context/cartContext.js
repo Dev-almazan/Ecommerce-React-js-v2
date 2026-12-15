@@ -12,8 +12,6 @@
        
         const [cart, setCart] = useState(init);
                 
-        console.log(cart) 
-
         const addCarrito = (valores) =>
         {
             setCart([...cart,valores]);
@@ -46,8 +44,6 @@
         {
         return cart.reduce((accu,item)=> accu +  item.cantidad,0 ) 
         }
-
-        console.log(cart)
 
         useEffect(() => {
             localStorage.setItem('cart',JSON.stringify(cart)) 

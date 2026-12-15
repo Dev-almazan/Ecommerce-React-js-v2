@@ -49,6 +49,7 @@ La aplicación estará disponible en `http://localhost:3000`.
 - `npm start`: alias original de Create React App para iniciar el entorno de desarrollo.
 - `npm test`: ejecuta las pruebas en modo interactivo.
 - `npm run test:ci`: ejecuta todas las pruebas una sola vez y termina.
+- `npm run test:coverage`: ejecuta las pruebas y genera el reporte de cobertura.
 - `npm run build`: genera la versión optimizada en `build/`.
 
 ## Estructura principal
@@ -59,6 +60,8 @@ La aplicación estará disponible en `http://localhost:3000`.
 - `src/router`: rutas públicas y privadas.
 - `src/img`: recursos gráficos.
 - `public`: archivos estáticos y plantilla HTML.
+- `test`: pruebas espejo organizadas por área o módulo.
+- `coverage`: reportes HTML y LCOV generados por Jest.
 
 ## Tecnologías
 

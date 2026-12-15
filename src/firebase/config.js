@@ -6,8 +6,6 @@ import { getAnalytics } from "firebase/analytics";
 
 import { getFirestore } from "firebase/firestore"
 
-
-
 const firebaseConfig = {
   apiKey: "AIzaSyBOvMSxhhJKOwLwfQB7pAZfSP5oEyh2GhI",
   authDomain: "ecommerce-react-82c8e.firebaseapp.com",
