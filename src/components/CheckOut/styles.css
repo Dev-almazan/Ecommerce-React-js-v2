@@ -1,8 +1,10 @@
 .formu
 {
-    margin:10% auto;
-    max-width: 40%;
-    padding: 2%;
+    margin: 112px auto 48px;
+    max-width: 680px;
+    padding: 28px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-md);
 }
 
 @media screen and (max-width:1600px){

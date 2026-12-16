@@ -2,37 +2,102 @@
 
 .itemlist
 {
-    
-  max-width:90%;
+  max-width:1180px;
   margin: 0 auto;
   justify-content: center;
-  padding-top: 8%;
+  padding: 0;
   height: auto;
+  margin-top: 10rem !important;
 }
 .productos
 {
-  padding: 1%;
-  max-width: 80%;
+  padding: 12px 0;
+  max-width: 100%;
   margin: 2% auto;
-}
+  row-gap: 8px;
 
+  
+}
 
 .tarjetas
 {
-  width: '18rem';
- background-color: #fff;
+  
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: 18px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.tarjetas:hover {
+  transform: translateY(-5px);
+  border-color: #d8e3f7;
+  box-shadow: var(--shadow-md);
+}
+
+.tarjetas .card-img-top {
+  height: 210px;
+  object-fit: contain;
+  padding: 20px;
+  background: linear-gradient(180deg, #f8fafc 0%, #fff 100%);
+}
+
+.tarjetas .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 18px 18px 12px;
+}
+
+.tarjetas .card-title {
+  min-height: 48px;
+  color: var(--color-text);
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.tarjetas h4 {
+  color: var(--color-primary) !important;
+  margin: 8px 0;
+}
+
+.tarjetas .card-text {
+  color: var(--color-muted);
+  margin-bottom: 0;
+}
+
+.tarjetas .card-footer {
+  background: transparent;
+  border-top: 0;
+  padding: 8px 18px 18px;
+}
+
+.tarjetas .btn {
+  min-height: 44px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+}
+
+.leyenda {
+  color: #64748b;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
 }
 
 /*Laptop*/
 
-@media screen and (max-width:1500px){
+@media screen and (max-width:1200px){
 
     .itemlist
     {
         
       max-width:90%;
-      padding-top: 10%;
-
+      margin-top: 3rem !important;
     }
     .productos
     {
@@ -55,9 +120,8 @@
 
   .itemlist
   {
-      
-    max-width:85%;
-    padding-top: 25%;
+    max-width:100%;
+    padding: 96px 12px 32px;
 
   }
   .productos

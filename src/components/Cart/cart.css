@@ -1,14 +1,15 @@
 .content
 {
-    padding-top: 5%;
+    min-height: 100vh;
+    padding: 112px 16px 48px;
    
 }
 
 .item
 {
-    max-width: 70%;
+    max-width: 1120px;
     margin: 0 auto;
-    padding: 2%;
+    padding: 24px;
    
 }
 

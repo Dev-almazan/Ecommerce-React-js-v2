@@ -10,6 +10,7 @@
   /* importamos componentes */
   
   import NavBar from '../components/NavBar/NavBar';
+  import Footer from '../components/Footer/Footer';
 
   import ItemListContainer from '../components/ItemListContainer/ItemListContainer';
 
@@ -41,13 +42,10 @@
         <BrowserRouter>
                                      
         {
-            user.logged ?
-           
-                <PublicRouter />
-            :
-                <PrivateRouter/>
-           
-                    
+          <>
+            {user.logged ? <PublicRouter /> : <PrivateRouter />}
+            <Footer />
+          </>
         }
         
 

@@ -7,6 +7,7 @@ import Offcanvas from 'react-bootstrap/Offcanvas';
 import logo from '../../img/logotipo.png'; 
 import CartWidget from './cartWidget.js';
 import './navbar.css';
+import StoreBanner from './StoreBanner';
 import {Link} from 'react-router-dom'; 
 import { CartContext } from "../../context/cartContext";
 import { LoginContext } from '../../context/loginContext';
@@ -21,11 +22,11 @@ const NavBar =()=> {
   return (
     <>
       {['sm'].map((expand) => (
-        <Navbar key={expand} className="mb-3 fixed-top shadow bg-light">
+        <Navbar key={expand} expand={expand} className="fixed-top shadow bg-light">
           <Container>
             <Link to="/" className='barra-der'><img className='logo-nav' src={logo}></img></Link>
                   <Navbar.Toggle aria-controls={`offcanvasNavbar-expand-${expand}`} />
-                  <Navbar.Offcanvas id={`navegacion-${expand}`} aria-labelledby={`offcanvasNavbarLabel-expand-${expand}`} placement="end">
+                  <Navbar.Offcanvas id={`offcanvasNavbar-expand-${expand}`} aria-labelledby={`offcanvasNavbarLabel-expand-${expand}`} placement="end">
                           <Offcanvas.Header closeButton>
                                 <Offcanvas.Title id={`offcanvasNavbarLabel-expand-${expand}`}></Offcanvas.Title>
                           </Offcanvas.Header>
@@ -60,7 +61,7 @@ const NavBar =()=> {
               </Navbar.Offcanvas>
              
           </Container>
-
+          <StoreBanner />
         </Navbar>
         
       ))}

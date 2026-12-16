@@ -1,0 +1,68 @@
+.store-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  width: 100%;
+  min-height: 36px;
+  padding: 5px 20px;
+  color: #f8fafc;
+  background: linear-gradient(90deg, #232f3e, #18212d);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 2px solid #ff9900;
+  font-size: 0.82rem;
+  line-height: 1.2;
+}
+
+.store-banner__message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.store-banner__eyebrow {
+  color: #febd69;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+}
+
+.store-banner__link {
+  flex: 0 0 auto;
+  color: #febd69;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.store-banner__link:hover,
+.store-banner__link:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 575.98px) {
+  .store-banner {
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 34px;
+    padding: 5px 14px;
+    font-size: 0.68rem;
+  }
+
+  .store-banner__message {
+    min-width: 0;
+    gap: 0;
+    white-space: nowrap;
+  }
+
+  .store-banner__eyebrow {
+    display: none;
+  }
+
+  .store-banner__link {
+    font-size: 0.68rem;
+  }
+}

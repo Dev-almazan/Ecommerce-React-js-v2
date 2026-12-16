@@ -11,7 +11,7 @@ const ItemList = ( {productos} ) => {
                         {
                                         productos.map((data=>
                                         (
-                                                <div className="col-lg-3 col-md-6 mb-4" key={data.id}>
+                                                <div className="col-lg-4 col-md-6 mb-4" key={data.id}>
                                                         <Card  className="tarjetas" >
                                                                 <Card.Img variant="top"  src={require(`../../img/media/${data.img}`)}></Card.Img>
                                                                 <Card.Body>

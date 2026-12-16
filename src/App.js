@@ -2,8 +2,8 @@
 /* importamos img    */
 
 
-  import './css/estilos.css';
   import 'bootstrap/dist/css/bootstrap.min.css';
+  import './css/estilos.css';
 
   /* importamos componentes comprimidos en componente AppRouter */
   
